@@ -10,7 +10,11 @@
 
 #include <cstddef>
 #include <cstdint>
+#if defined(__MUSA__)
+#include <musa_runtime.h>
+#else
 #include <cuda_runtime.h>
+#endif
 
 #include "cudaq/qec/decoder.h"
 
